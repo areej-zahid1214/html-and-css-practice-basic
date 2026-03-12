@@ -1,0 +1,23 @@
+*{
+    padding: o;
+    margin:0 ;
+    box-sizing: border-box;
+}
+.navbar{
+    width:100px ;
+    margin: 15px;
+}
+  
+.navbar li{
+   display: flex; 
+   list-style: none;
+  
+}
+.navbar ul{
+    display: flex;
+    gap: 100px;
+}
+.navbar li a{
+    text-decoration: none;
+}
+
